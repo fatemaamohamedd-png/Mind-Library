@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mind Library | المكتبة العقلية</title>
+  <link rel="stylesheet" href="mind.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+
+  <nav class="navbar">
+    <div class="logo">MIND <span>LIBRARY</span></div>
+    <div class="login-container">
+        <input type="text" placeholder="اسم المستخدم">
+        <input type="password" placeholder="كلمة المرور">
+        <button type="submit">دخول</button>
+    </div>
+</nav>
+
+
+
+ <header>
+    <h1><i class="fas fa-brain"></i> Mind Library</h1>
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="🔍 ابحث عن كتاب ...">
+    </div>
+    <div class="categories" id="categoriesContainer"></div>
+  </header>
+
+  <main class="book-grid" id="bookGrid"></main>
+
+  <footer>
+    <p>📚 اكتشف آلاف الكتب في مكتبتك العقلية | رحلة المعرفة تبدأ هنا</p>
+  </footer>
+
+  <div id="bookModal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal" id="closeModalBtn">&times;</span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <div class="book-meta" style="justify-content: center; gap: 20px;">
+        <span id="modalCategory"></span>
+      </div>
+    </div>
+ </div>
+
+
+ <script src="mind.js"></script>
+</body>
+</html>
